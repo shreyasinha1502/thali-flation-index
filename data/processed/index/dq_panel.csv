@@ -1,4 +1,4 @@
 geo,thali,n_dates,n_ok,n_missing,n_excluded,first_date,last_date,dropped
-All India,nonveg_thali,92,92,0,0,2026-09-29,2026-12-30,
-All India,veg_thali,92,92,0,0,2026-09-29,2026-12-30,
+All India,nonveg_thali,93,93,0,0,2026-09-29,2026-12-31,
+All India,veg_thali,93,93,0,0,2026-09-29,2026-12-31,
 Delhi,*,0,0,0,0,,,no live source for this geography yet
